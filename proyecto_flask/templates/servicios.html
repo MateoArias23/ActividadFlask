@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Servicios - Cafetería Aroma{% endblock %}
+
+{% block content %}
+    <h2>Servicios de Cafetería Aroma</h2>
+    <ul>
+        <li>Desayunos y brunch todos los días</li>
+        <li>Café de especialidad y bebidas artesanales</li>
+        <li>Repostería casera</li>
+        <li>Wifi y espacio de coworking</li>
+        <li>Eventos privados y catering</li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80" alt="Servicios Cafetería" style="width:100%;max-width:400px;border-radius:12px;margin:24px 0;">
+
+    <h2 style="margin-top:40px;">Nuestro Menú</h2>
+    <p>Explora nuestras opciones deliciosas:</p>
+    <table class="menu-table" style="width:100%;border-collapse:collapse;margin-bottom:24px;">
+        <thead style="background:#8d6e63;color:#fff;">
+            <tr>
+                <th>Producto</th>
+                <th>Precio</th>
+                <th>Descripción</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="background:#ffe0b2;font-weight:bold;"><td colspan="3">Cafés</td></tr>
+            <tr style="border-bottom:1px solid #bcaaa4;"><td>Espresso</td><td>$2.50</td><td>Un café fuerte y concentrado, perfecto para energizar tu día.</td></tr>
+            <tr style="border-bottom:1px solid #bcaaa4;"><td>Cappuccino</td><td>$3.50</td><td>Espresso cremoso con leche vaporizada y espuma de leche.</td></tr>
+            <tr style="border-bottom:1px solid #bcaaa4;"><td>Café Americano</td><td>$2.99</td><td>Un café suave y equilibrado, perfecto para quienes disfrutan de un sabor limpio y auténtico.</td></tr>
+            <tr style="border-bottom:1px solid #bcaaa4;"><td>Mochaccino</td><td>$3.99</td><td>Un delicioso café con chocolate, leche espumosa y un toque dulce, perfecto para los que buscan algo más indulgente.</td></tr>
+            <tr style="background:#ffe0b2;font-weight:bold;"><td colspan="3">Bebidas</td></tr>
+            <tr style="border-bottom:1px solid #bcaaa4;"><td>Té Verde Frío</td><td>$4.50</td><td>Refrescante y saludable, un té verde infusionado con hierbas y servido frío, para los que prefieren algo ligero.</td></tr>
+            <tr style="background:#ffe0b2;font-weight:bold;"><td colspan="3">Repostería</td></tr>
+            <tr style="border-bottom:1px solid #bcaaa4;"><td>Tarta de Chocolate</td><td>$5.00</td><td>Un pastel decadente con chocolate oscuro y relleno suave.</td></tr>
+            <tr style="border-bottom:1px solid #bcaaa4;"><td>Croissant Clásico</td><td>$4.50</td><td>Un delicioso croissant recién horneado, suave por dentro y perfectamente crujiente por fuera.</td></tr>
+            <tr style="border-bottom:1px solid #bcaaa4;"><td>Croissant de Chocolate</td><td>$5.50</td><td>Relleno de chocolate suave y de alta calidad, una experiencia deliciosa en cada bocado.</td></tr>
+            <tr style="border-bottom:1px solid #bcaaa4;"><td>Tarta de Limón</td><td>$6.99</td><td>Un postre refrescante, con una base crujiente y un relleno cremoso de limón, ideal para un toque ácido y dulce.</td></tr>
+            <tr style="border-bottom:1px solid #bcaaa4;"><td>Galletas Caseras</td><td>$3.99</td><td>Galletas frescas y crujientes, disponibles en sabores como avena, chocolate y vainilla. ¡Una delicia para compartir!</td></tr>
+            <tr style="background:#ffe0b2;font-weight:bold;"><td colspan="3">Snacks</td></tr>
+            <tr style="border-bottom:1px solid #bcaaa4;"><td>Sandwich de Jamón y Queso</td><td>$7.50</td><td>Pan recién horneado con jamón de calidad y queso fundido, una opción sabrosa y reconfortante.</td></tr>
+        </tbody>
+    </table>
+    <p>Lista de ingredientes destacados:</p>
+    <ul>
+        <li>Café arábica de origen único</li>
+        <li>Leche orgánica</li>
+        <li>Chocolate belga premium</li>
+    </ul>
+{% endblock %}
